@@ -1,0 +1,7 @@
+# 🎯 EXPENSE TRACKER - Required Python packages
+Flask==3.1.2              # Main web framework
+flask-cors==5.0.0          # Allow React frontend to connect
+flask-sqlalchemy==3.0.5    # Database management
+python-dotenv==1.0.0       # Environment variables (.env file)
+pandas==2.0.3              # CSV processing and data analysis
+psycopg2-binary==2.9.7     # PostgreSQL database connection

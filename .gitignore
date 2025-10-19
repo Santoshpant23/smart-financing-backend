@@ -1,0 +1,80 @@
+# 🔐 EXPENSE TRACKER - Git Ignore File
+# This tells Git what files NOT to track/upload to GitHub
+
+# 🔒 Environment & Secrets (NEVER commit these!)
+.env
+*.env
+.env.local
+.env.production
+.env.staging
+
+# 🗄️ Database Files (don't commit local database)
+*.db
+*.sqlite
+*.sqlite3
+expenses.db
+instance/
+
+# 🐍 Python Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 📁 Virtual Environment (your backend/ folder)
+backend/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 📤 Uploaded Files (CSV files users upload)
+uploads/
+*.csv
+sample_expenses.csv  
+
+# 🔧 IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 📊 Logs & Temporary Files
+*.log
+logs/
+tmp/
+temp/
+
+# 🧪 Testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# 🖥️ OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
